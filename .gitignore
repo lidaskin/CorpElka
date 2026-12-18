@@ -1,0 +1,5 @@
+node_modules/
+*.sqlite*
+check.png
+check-guest.png
+check-host.png

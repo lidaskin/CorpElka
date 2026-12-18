@@ -1,0 +1,18 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Новогодняя ёлка</title><link rel="stylesheet" href="/style.css">
+<body class="host"><main id="stage"><canvas width="1920" height="1080"></canvas>
+<div class="star-light" aria-hidden="true"><span></span><span></span><span></span></div>
+<div id="snow"></div>
+<aside><img alt="QR-код"><strong>Добавьте селфи</strong><span>Наведите камеру<br>на QR-код</span></aside></main>
+<footer aria-label="Пульт ведущего">
+<button id="prev" aria-label="Прокрутить влево">‹</button>
+<nav aria-label="Управление ёлкой">
+<a target="_blank" href="/screen">Большой экран ↗</a>
+<button id="save">Скачать PNG</button>
+
+<form><input maxlength="60" required aria-label="Название мероприятия"><button>Сохранить название</button></form>
+<label>Сеть для QR <select></select></label> <a id="url" target="_blank">Страница гостя ↗</a>
+<button class="light" id="close">Завершить приём</button><button class="light" id="reset">Новая ёлка</button>
+<div id="list"></div></nav><button id="next" aria-label="Прокрутить вправо">›</button>
+</footer><output hidden>Нет связи с сервером</output><script src="/guest.js"></script><script src="/show.js"></script></html>
+
+
